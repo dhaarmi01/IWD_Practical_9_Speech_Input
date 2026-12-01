@@ -1,0 +1,38 @@
+# Laboratory stack: Flask API + nginx frontend.
+#   docker compose up --build
+#   then open http://localhost:8080
+#
+# The API is also published on localhost:8767. On this host the compose
+# bridge did not pass inter-container TCP (ping between services was lost),
+# so the frontend proxies /api/ through the host gateway to that published port.
+# On a typical Docker Engine, API_UPSTREAM=backend:8766 also works.
+services:
+  backend:
+    build:
+      context: ./backend
+    environment:
+      PORT: "8766"
+      FRONTEND_ORIGIN: "http://localhost:8080,http://127.0.0.1:8080"
+      TORCH_HOME: /app/backend/torch_cache
+      SQLITE_PATH: /app/backend/data/predictions.db
+    volumes:
+      - preddata:/app/backend/data
+    expose:
+      - "8766"
+    ports:
+      - "8767:8766"
+  frontend:
+    build:
+      context: ./frontend
+      args:
+        VITE_API_URL: ""
+    environment:
+      API_UPSTREAM: host.docker.internal:8767
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "8080:80"
+    depends_on:
+      - backend
+volumes:
+  preddata:

@@ -1,0 +1,22 @@
+{
+  "models": [
+    {
+      "id": "iris-random-forest",
+      "name": "Iris Random Forest",
+      "task": "iris",
+      "algorithm": "RandomForestClassifier",
+      "accuracy": 0.9,
+      "macro_f1": 0.8997,
+      "n_test": 30
+    },
+    {
+      "id": "sentiment-tfidf-logreg",
+      "name": "Sentiment TF-IDF + Logistic Regression",
+      "task": "sentiment",
+      "algorithm": "TfidfVectorizer + LogisticRegression",
+      "accuracy": 0.7,
+      "macro_f1": 0.6911,
+      "n_test": 30
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+flask>=3.0,<3.2
+flask-cors>=5.0
+gunicorn>=23.0
+scikit-learn>=1.5
+pandas>=2.0
+numpy>=1.26
+joblib>=1.4
+pillow>=10.0
+pytest>=8.0
+# torch / torchvision are installed from the CPU wheel index in Docker
+# (see backend/Dockerfile). Locally they are already present in the lab venv.

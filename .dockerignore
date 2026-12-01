@@ -1,0 +1,10 @@
+**/__pycache__
+**/.pytest_cache
+**/node_modules
+**/dist
+**/.vite
+**/.git
+backend/data/predictions.db
+**/*.pyc
+ref
+screenshots

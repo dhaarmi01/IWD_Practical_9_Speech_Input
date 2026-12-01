@@ -1,0 +1,14 @@
+# Render Blueprint (Practical 10). New > Blueprint > select this repository.
+# The application uses a local SQLite file, so no database secret is required.
+# Optional FRONTEND_ORIGIN is only needed if the UI is hosted on a different origin.
+services:
+  - type: web
+    name: dhaarmi-intelligent-lab
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: PORT
+        value: "10000"
+      - key: FRONTEND_ORIGIN
+        sync: false

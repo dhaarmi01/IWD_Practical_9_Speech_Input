@@ -1,0 +1,151 @@
+text,label,source
+I really enjoyed this product.,Positive,sample training set prepared for this practical
+I enjoyed the workshop very much.,Positive,sample training set prepared for this practical
+I enjoyed every chapter of this book.,Positive,sample training set prepared for this practical
+The application is excellent.,Positive,sample training set prepared for this practical
+This is an excellent summary of the topic.,Positive,sample training set prepared for this practical
+The documentation is excellent and complete.,Positive,sample training set prepared for this practical
+This course is well organised and clear.,Positive,sample training set prepared for this practical
+The steps are clear and easy to follow.,Positive,sample training set prepared for this practical
+The lecture was inspiring and useful.,Positive,sample training set prepared for this practical
+The examples were useful and easy to try.,Positive,sample training set prepared for this practical
+What a wonderful experience this has been.,Positive,sample training set prepared for this practical
+The staff were kind and very helpful.,Positive,sample training set prepared for this practical
+The mentor was helpful and encouraging.,Positive,sample training set prepared for this practical
+I love how simple this interface is.,Positive,sample training set prepared for this practical
+I love the clean layout of this page.,Positive,sample training set prepared for this practical
+The model works beautifully on the test set.,Positive,sample training set prepared for this practical
+This is a fantastic and carefully designed tool.,Positive,sample training set prepared for this practical
+What a fantastic result for a first attempt.,Positive,sample training set prepared for this practical
+I am pleased with the documentation.,Positive,sample training set prepared for this practical
+I am happy with the results of the experiment.,Positive,sample training set prepared for this practical
+I am delighted with the final output.,Positive,sample training set prepared for this practical
+I am satisfied with the quality of this dataset.,Positive,sample training set prepared for this practical
+I feel confident after practising these steps.,Positive,sample training set prepared for this practical
+The dashboard looks elegant and is easy to read.,Positive,sample training set prepared for this practical
+"Great work, I would recommend this to a classmate.",Positive,sample training set prepared for this practical
+I would gladly recommend this lesson.,Positive,sample training set prepared for this practical
+The explanation was outstanding.,Positive,sample training set prepared for this practical
+I found the examples very helpful.,Positive,sample training set prepared for this practical
+The service was prompt and friendly.,Positive,sample training set prepared for this practical
+This book is delightful and easy to follow.,Positive,sample training set prepared for this practical
+The workshop exceeded my expectations.,Positive,sample training set prepared for this practical
+A brilliant summary of the topic.,Positive,sample training set prepared for this practical
+The pages load quickly and the layout is pleasant.,Positive,sample training set prepared for this practical
+I appreciate the clear error messages.,Positive,sample training set prepared for this practical
+This update improved the accuracy noticeably.,Positive,sample training set prepared for this practical
+The mentor gave encouraging and useful feedback.,Positive,sample training set prepared for this practical
+Everything worked smoothly from the first attempt.,Positive,sample training set prepared for this practical
+The API response was fast and correct.,Positive,sample training set prepared for this practical
+Such a lovely and thoughtful design.,Positive,sample training set prepared for this practical
+The lab session was productive and enjoyable.,Positive,sample training set prepared for this practical
+The typography is elegant and pleasant to read.,Positive,sample training set prepared for this practical
+I am impressed by how quickly the page updates.,Positive,sample training set prepared for this practical
+This was a rewarding and enjoyable practical.,Positive,sample training set prepared for this practical
+"The feedback was kind, clear and helpful.",Positive,sample training set prepared for this practical
+I am glad I spent time on this exercise.,Positive,sample training set prepared for this practical
+The charts are beautiful and easy to understand.,Positive,sample training set prepared for this practical
+A truly helpful introduction to the subject.,Positive,sample training set prepared for this practical
+The program ran perfectly on my first try.,Positive,sample training set prepared for this practical
+I welcome this improvement; it is excellent.,Positive,sample training set prepared for this practical
+The course notes are friendly and well written.,Positive,sample training set prepared for this practical
+I am very disappointed with this product.,Negative,sample training set prepared for this practical
+I am disappointed by the missing files.,Negative,sample training set prepared for this practical
+The application is terrible and confusing.,Negative,sample training set prepared for this practical
+This was a terrible first impression.,Negative,sample training set prepared for this practical
+This was a waste of time.,Negative,sample training set prepared for this practical
+I hate how slowly the page loads.,Negative,sample training set prepared for this practical
+I hate these constant error messages.,Negative,sample training set prepared for this practical
+The results are poor and unreliable.,Negative,sample training set prepared for this practical
+The lecture was boring and hard to follow.,Negative,sample training set prepared for this practical
+I am unhappy with the final grade of this work.,Negative,sample training set prepared for this practical
+The instructions are unclear and frustrating.,Negative,sample training set prepared for this practical
+This is a bad example of documentation.,Negative,sample training set prepared for this practical
+The model failed on almost every test.,Negative,sample training set prepared for this practical
+I regret choosing this approach.,Negative,sample training set prepared for this practical
+The interface is ugly and difficult to use.,Negative,sample training set prepared for this practical
+Support was unhelpful and slow to reply.,Negative,sample training set prepared for this practical
+The error messages are useless.,Negative,sample training set prepared for this practical
+I found several serious bugs in the code.,Negative,sample training set prepared for this practical
+This dataset is messy and incomplete.,Negative,sample training set prepared for this practical
+The experiment produced disappointing accuracy.,Negative,sample training set prepared for this practical
+I am angry about the missing files.,Negative,sample training set prepared for this practical
+The service crashed during the demonstration.,Negative,sample training set prepared for this practical
+Nothing in this chapter makes sense.,Negative,sample training set prepared for this practical
+The chart is misleading and badly labelled.,Negative,sample training set prepared for this practical
+I do not recommend this library.,Negative,sample training set prepared for this practical
+The output was wrong every time I tried.,Negative,sample training set prepared for this practical
+This was a painful and confusing lab session.,Negative,sample training set prepared for this practical
+The typography is ugly and the contrast is poor.,Negative,sample training set prepared for this practical
+I am tired of these constant failures.,Negative,sample training set prepared for this practical
+The API kept returning server errors.,Negative,sample training set prepared for this practical
+This update made the program worse.,Negative,sample training set prepared for this practical
+The explanation was sloppy and incomplete.,Negative,sample training set prepared for this practical
+I feel lost and frustrated after reading this.,Negative,sample training set prepared for this practical
+"The page is slow, confusing and ugly.",Negative,sample training set prepared for this practical
+This tool failed to solve even a simple case.,Negative,sample training set prepared for this practical
+I had a horrible time trying to install it.,Negative,sample training set prepared for this practical
+The notes are badly written and incomplete.,Negative,sample training set prepared for this practical
+Everything about this demo is frustrating.,Negative,sample training set prepared for this practical
+The results were worse than a random guess.,Negative,sample training set prepared for this practical
+I am unhappy and disappointed with the design.,Negative,sample training set prepared for this practical
+This is poor quality work and hard to trust.,Negative,sample training set prepared for this practical
+The example code is broken and useless.,Negative,sample training set prepared for this practical
+I would not recommend this confusing guide.,Negative,sample training set prepared for this practical
+The server was unreliable and crashed again.,Negative,sample training set prepared for this practical
+A disappointing and frustrating experience.,Negative,sample training set prepared for this practical
+The layout is messy and difficult to read.,Negative,sample training set prepared for this practical
+I wasted an afternoon on these errors.,Negative,sample training set prepared for this practical
+The comments in the code are unhelpful.,Negative,sample training set prepared for this practical
+This chapter is boring and badly organised.,Negative,sample training set prepared for this practical
+The final output looks ugly and unfinished.,Negative,sample training set prepared for this practical
+The meeting is scheduled for Monday afternoon.,Neutral,sample training set prepared for this practical
+The file contains one hundred and fifty rows.,Neutral,sample training set prepared for this practical
+This chapter describes how to start the server.,Neutral,sample training set prepared for this practical
+The dataset has three classes of equal size.,Neutral,sample training set prepared for this practical
+Python 3 is required to run the script.,Neutral,sample training set prepared for this practical
+The office opens at nine and closes at five.,Neutral,sample training set prepared for this practical
+The report is due at the end of the week.,Neutral,sample training set prepared for this practical
+This function returns a JSON object.,Neutral,sample training set prepared for this practical
+The default port for the API is 8755.,Neutral,sample training set prepared for this practical
+There are four numeric measurements in each row.,Neutral,sample training set prepared for this practical
+The folder also includes a README file.,Neutral,sample training set prepared for this practical
+Students may use Flask or FastAPI for this practical.,Neutral,sample training set prepared for this practical
+"The table lists month, sales and orders.",Neutral,sample training set prepared for this practical
+A train-test split of twenty percent was used.,Neutral,sample training set prepared for this practical
+The form has a name field and a message field.,Neutral,sample training set prepared for this practical
+The library is imported at the top of the file.,Neutral,sample training set prepared for this practical
+This sentence is an example of a factual statement.,Neutral,sample training set prepared for this practical
+The model is stored as a joblib file.,Neutral,sample training set prepared for this practical
+The campus is in Rajkot.,Neutral,sample training set prepared for this practical
+The course code is 01AL0501.,Neutral,sample training set prepared for this practical
+The request method is POST and the path is /predict.,Neutral,sample training set prepared for this practical
+Each record has an identifier and a species label.,Neutral,sample training set prepared for this practical
+The stylesheet is kept in the css folder.,Neutral,sample training set prepared for this practical
+Today is a weekday.,Neutral,sample training set prepared for this practical
+The chart type can be a line or a bar.,Neutral,sample training set prepared for this practical
+The author email in Git is a placeholder address.,Neutral,sample training set prepared for this practical
+This paragraph only states a procedure step.,Neutral,sample training set prepared for this practical
+The package versions are listed in requirements.txt.,Neutral,sample training set prepared for this practical
+A browser is used to open the local page.,Neutral,sample training set prepared for this practical
+The test client does not start a public server.,Neutral,sample training set prepared for this practical
+The repository is stored in a local folder.,Neutral,sample training set prepared for this practical
+The script writes a comma-separated file.,Neutral,sample training set prepared for this practical
+"This page has a header, a main region and a footer.",Neutral,sample training set prepared for this practical
+The classifier has three possible labels.,Neutral,sample training set prepared for this practical
+The measurements are recorded in centimetres.,Neutral,sample training set prepared for this practical
+The notes refer to step five of the procedure.,Neutral,sample training set prepared for this practical
+A sticky header remains at the top of the page.,Neutral,sample training set prepared for this practical
+The sample file has six rows after the heading.,Neutral,sample training set prepared for this practical
+"The project contains HTML, CSS and JavaScript files.",Neutral,sample training set prepared for this practical
+This API accepts JSON and returns JSON.,Neutral,sample training set prepared for this practical
+The laboratory session lasts four hours.,Neutral,sample training set prepared for this practical
+The index lists twelve practical titles.,Neutral,sample training set prepared for this practical
+Two canvas elements are placed on the page.,Neutral,sample training set prepared for this practical
+The command starts a local development server.,Neutral,sample training set prepared for this practical
+"The data columns are month, sales and orders.",Neutral,sample training set prepared for this practical
+A configuration file can store the port number.,Neutral,sample training set prepared for this practical
+The unit of the table is not a currency.,Neutral,sample training set prepared for this practical
+This paragraph names the files in the folder.,Neutral,sample training set prepared for this practical
+The experiment uses a train and test split.,Neutral,sample training set prepared for this practical
+The document is formatted on A4 paper.,Neutral,sample training set prepared for this practical
